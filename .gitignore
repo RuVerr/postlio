@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Temporary video files
+temp/
+uploads/
+output/
+*.mp4
+*.mov
+*.webm

@@ -1,0 +1,15 @@
+{
+  "408708600": [
+    {
+      "id": "46d72e6f-6458-4cb0-81a2-38050034ed0c",
+      "name": "ЗАЧЕМУ",
+      "type": "circle",
+      "watermark": {
+        "text": "@zachemuu",
+        "position": "center",
+        "opacity": 20,
+        "fontSize": 50
+      }
+    }
+  ]
+}
